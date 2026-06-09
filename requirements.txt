@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+librosa==0.10.1
+pydub==0.25.1
+numpy==1.26.4
+soundfile==0.12.1
